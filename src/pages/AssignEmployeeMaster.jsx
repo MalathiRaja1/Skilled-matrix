@@ -370,7 +370,7 @@ export default function AssignEmployeeMaster() {
             <thead>
               <tr>
          <th>Employee</th><th>Area</th><th>Work Station</th>
-<th>T (Training plan)</th>
+<th>T (Training Scheduled)</th>
 <th>U (Under training)</th>
 <th>A (Authorised)</th>
 <th>C (Competent To Trained Others)</th>

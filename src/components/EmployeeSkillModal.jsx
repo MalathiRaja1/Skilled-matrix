@@ -34,7 +34,7 @@ const STAGES = [
   { key: 'C', label: 'Competent to train' },
   { key: 'A', label: 'Authorised' },
   { key: 'U', label: 'Under training' },
-  { key: 'T', label: 'Trained' },
+  { key: 'T', label: 'Trained Scheduled' },
 ]
 
 export default function EmployeeSkillModal({ employee, assignments, onClose }) {

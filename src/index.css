@@ -3367,3 +3367,37 @@ html, body, #root { margin: 0; padding: 0; width: 100%; height: 100%; }
   color: #fff;
   transform: none;
 }
+
+/* KPI cards beside the logo */
+.dash-header-inner { flex-wrap: nowrap; }
+.dash-brand { flex-shrink: 0; }
+.dash-header .kpi-row { flex: 1; min-width: 0; margin: 0; padding: 10px 0; }
+.dash-header .kpi-tile { padding: 6px 10px; }
+.dash-header .kpi-tile b { font-size: 1.25rem; }
+
+@media (max-width: 1100px) {
+  .dash-header-inner { flex-wrap: wrap; }
+  .dash-header .kpi-row { flex-basis: 100%; }
+}
+/* Smaller employee popup */
+.emp-modal { width: min(620px, 92vw); max-height: 80vh; }
+.emp-modal-banner { padding: 4px 12px; }
+.emp-modal-banner span { font-size: 1rem; }
+.emp-modal-body { padding: 12px 14px 14px; }
+.emp-modal-head { gap: 14px; }
+.emp-modal .stamp.big { width: 78px; height: 96px; }
+.emp-modal-info h2 { font-size: 1.05rem; }
+.emp-modal-summary { margin-top: 6px; }
+.emp-modal .area-card { margin-top: 10px; padding: 8px 12px 2px; }
+.emp-modal .area-bar { margin: 0 -12px 2px; }
+.emp-modal .area-row { grid-template-columns: 170px 1fr; padding: 5px 0; }
+.emp-modal .station-chip { padding: 2px 8px; font-size: 0.8rem; }
+
+/* Assign Report colours */
+.sheet { border: 1px solid #7a8fb5; }
+.sheet-banner { background: linear-gradient(90deg, #005eb8, #00a3a1); }
+.sheet-table th, .sheet-table td { border-color: #9fb0cc; }
+.sheet-table th.sheet-section { background: #1f3a6e; color: #fff; }
+.sheet-label { background: #dbeafe; color: #1f3a6e; }
+.sheet-colhead th { background: #d5f2ef; color: #0b5c59; }
+.sheet-table tbody tr:nth-child(even) td:not(.sheet-label) { background: #f5f9ff; }

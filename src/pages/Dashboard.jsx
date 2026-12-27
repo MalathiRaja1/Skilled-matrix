@@ -128,19 +128,28 @@ const handlePrint = () => window.print()
           </div>
         </div>
       </div>
+<header className="dash-header">
+  <div className="dash-header-inner">
+    <div className="dash-brand">
+      {logoOk ? (
+        <img src="/logo.png" alt="Logo" onError={() => setLogoOk(false)} />
+      ) : (
+        <span>Skill Matrix</span>
+      )}
+    </div>
 
-      <header className="dash-header">
-        <div className="dash-header-inner">
-          <div className="dash-brand">
-            {logoOk ? (
-              <img src="/logo.png" alt="Logo" onError={() => setLogoOk(false)} />
-            ) : (
-              <span>Skill Matrix</span>
-            )}
-          </div>
-        </div>
-      </header>
-
+    {!loading && (
+      <div className="kpi-row">
+        <div className="kpi-tile"><small>Employees</small><b>{visible.length}</b></div>
+        <div className="kpi-tile"><small>Competent stations</small><b>{kpi.comp}</b></div>
+        <div className="kpi-tile"><small>Under training</small><b>{kpi.tr}</b></div>
+        <div className="kpi-tile"><small>Average skill</small><b>{avgSkill}%</b></div>
+        <div className="kpi-tile"><small>Training Scheduled</small><b>{kpi.need}</b></div>
+      </div>
+    )}
+  </div>
+</header>
+     
       {/* Department buttons on their own line */}
       <div className="dash-filterbar">
         <div className="dash-filterbar-inner">
@@ -194,19 +203,13 @@ const handlePrint = () => window.print()
   <PrintIcon />
 </button>
               </div>
-        <div className="kpi-row">
-                <div className="kpi-tile"><small>Employees</small><b>{visible.length}</b></div>
-                <div className="kpi-tile"><small>Competent stations</small><b>{kpi.comp}</b></div>
-                <div className="kpi-tile"><small>Under training</small><b>{kpi.tr}</b></div>
-                <div className="kpi-tile"><small>Average skill</small><b>{avgSkill}%</b></div>
-                <div className="kpi-tile"><small>Need training</small><b>{kpi.need}</b></div>
-              </div>
+      
 
               <div className="stage-legend">
                 <span><i className="lg lg-c" />C competent</span>
                 <span><i className="lg lg-a" />A authorised</span>
                 <span><i className="lg lg-u" />U under training</span>
-                <span><i className="lg lg-t" />T training plan</span>
+                <span><i className="lg lg-t" />T Training Scheduled</span>
               </div>
 
          {visible.length === 0 ? (

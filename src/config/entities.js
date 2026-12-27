@@ -39,7 +39,9 @@ export const entities = {
       { key: 'contractorId', label: 'Contractor ID', editableOnCreateOnly: true },
       { key: 'contractorName', label: 'Contractor Name' },
       { key: 'contractorPhoto', label: 'Photo', type: 'photo' },
-      { key: 'dateOfJoining', label: 'Date of Joining', type: 'date' }
+      { key: 'dateOfJoining', label: 'Date of Joining', type: 'date' },
+      { key: 'phoneNo', label: 'Phone No', type: 'phone', maxLength: 10 },
+      { key: 'deptCode', label: 'Department', type: 'select', optionsEndpoint: 'departments', optionValue: 'deptCode', optionLabel: 'deptName' },
     ]
   },
   eaton: {
@@ -50,7 +52,9 @@ export const entities = {
       { key: 'eatonId', label: 'Eaton ID', editableOnCreateOnly: true },
       { key: 'eatonName', label: 'Eaton Name' },
       { key: 'photo', label: 'Photo', type: 'photo' },
-      { key: 'dateOfJoining', label: 'Date of Joining', type: 'date' }
+      { key: 'dateOfJoining', label: 'Date of Joining', type: 'date' },
+      { key: 'phoneNo', label: 'Phone No', type: 'phone', maxLength: 10 },
+{ key: 'deptCode', label: 'Department', type: 'select', optionsEndpoint: 'departments', optionValue: 'deptCode', optionLabel: 'deptName' },
     ]
   },
   employee: {
